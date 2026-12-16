@@ -1,0 +1,980 @@
+[
+  {
+    "dorsal": "100",
+    "foto": "fotos/100.jpg",
+    "total_fotos": 8,
+    "nota": "Woman with silver mirrored sunglasses, light lavender Nike Pro top, black shorts, yellow/blue wristbands"
+  },
+  {
+    "dorsal": "101",
+    "foto": "fotos/101.jpg",
+    "total_fotos": 6,
+    "nota": "Woman in black Nike visor, dark braids, coral/orange Nike sleeveless tank top (with matching teammate behind)"
+  },
+  {
+    "dorsal": "102",
+    "foto": "fotos/102.jpg",
+    "total_fotos": 5,
+    "nota": "woman, dark hair tied back, purple-red mirrored sunglasses, gold cross necklace, black sleeveless top, maroon plaid shorts, smartwatch and blue wristband on left wrist"
+  },
+  {
+    "dorsal": "103",
+    "foto": "fotos/103.jpg",
+    "total_fotos": 6,
+    "nota": "Dupla of two women in black Rogue Runners visors, black 'LOVE / Team Soulsisters' (Michy and Diana) sleeveless tops, white pleated tennis skirts, neon-green/grey socks."
+  },
+  {
+    "dorsal": "104",
+    "foto": "fotos/104.jpg",
+    "total_fotos": 7,
+    "nota": "woman with sleek dark ponytail, white Saol crop top, black shorts, gold necklace, white wristband"
+  },
+  {
+    "dorsal": "105",
+    "foto": "fotos/105.jpg",
+    "total_fotos": 11,
+    "nota": "Duo of women in matching black/purple/pink dotted HYROX SPRINT tank tops and black bottoms; right athlete wears white Dorsal wristband."
+  },
+  {
+    "dorsal": "106",
+    "foto": "fotos/106.jpg",
+    "total_fotos": 4,
+    "nota": "Two women in black sports bras and maroon shorts; left has black SPORT visor and gloves, right has black Nike cap and blonde ponytail"
+  },
+  {
+    "dorsal": "107",
+    "foto": "fotos/107.jpg",
+    "total_fotos": 4,
+    "nota": "Woman in black-framed glasses, braided hair, blue/purple gradient 'NOI Siamo RS' sleeveless top, wolf-head tattoo on right shoulder"
+  },
+  {
+    "dorsal": "108",
+    "foto": "fotos/108.jpg",
+    "total_fotos": 5,
+    "nota": "two women in black tank tops and black shorts, left with pink mirrored sunglasses and pink hair ribbon, right with UA top and shoulder tattoo"
+  },
+  {
+    "dorsal": "109",
+    "foto": "fotos/109.jpg",
+    "total_fotos": 9,
+    "nota": "Woman with black Adidas visor, braided ponytail, black Adidas sports bra, black leggings, purple towel at waist, white sweatband and watch on left wrist, blue/yellow wristbands on right wrist."
+  },
+  {
+    "dorsal": "110",
+    "foto": "fotos/110.jpg",
+    "total_fotos": 14,
+    "nota": "Woman with braided hair and colorful star clips, orange mirrored sunglasses, purple sports bra, coral-red shorts, orange/purple ANDRE compression sleeve on left forearm, smartwatch and blue/yellow wristbands on right wrist."
+  },
+  {
+    "dorsal": "111",
+    "foto": "fotos/111.jpg",
+    "total_fotos": 15,
+    "nota": "Woman, high bun, red/orange mirrored sunglasses, dark purple crop top, neon coral Adidas shorts, black waist belt, yellow/white wristbands"
+  },
+  {
+    "dorsal": "112",
+    "foto": "fotos/112.jpg",
+    "total_fotos": 6,
+    "nota": "woman in profile with black Hyrox headband, teal glasses, braid, champagne sports bra, Maktub arm tattoo, grey fingerless gloves"
+  },
+  {
+    "dorsal": "113",
+    "foto": "fotos/113.jpg",
+    "total_fotos": 1,
+    "nota": "Woman, purple visor, black Umbro sports bra, purple shorts over black liner, green cloth at waist, black socks and shoes, blue/yellow wristband and watch on left wrist."
+  },
+  {
+    "dorsal": "114",
+    "foto": "fotos/114.jpg",
+    "total_fotos": 8,
+    "nota": "Dupla con gafas espejo marco rosa y short negro con tres rayas blancas; derecha con top negro escote en V y tatuaje en brazo izquierdo, izquierda con top negro sin mangas"
+  },
+  {
+    "dorsal": "115",
+    "foto": "fotos/115.jpg",
+    "total_fotos": 11,
+    "nota": "two women in matching grey ribbed Henko crop tops and black bottoms, left with pink mirrored sunglasses and pink bandana, right with blue sunglasses and black bandana"
+  },
+  {
+    "dorsal": "116",
+    "foto": "fotos/116.jpg",
+    "total_fotos": 8,
+    "nota": "Woman with dark half-up hair, gold flower earrings, yellow racerback sports bra, black leggings, ribcage tattoo, yellow watch on left wrist, white QR and blue wristbands on right wrist"
+  },
+  {
+    "dorsal": "117",
+    "foto": "fotos/117.jpg",
+    "total_fotos": 4,
+    "nota": "Woman with dark ponytail, stud earrings, blue-and-black patterned sports bra and matching shorts, yellow and blue wristbands"
+  },
+  {
+    "dorsal": "118",
+    "foto": "fotos/118.jpg",
+    "total_fotos": 6,
+    "nota": "Two women (dupla) in matching mauve sports bras, dark burgundy Gymshark shorts, and dark socks; left has dark sunglasses and shoulder tattoo, right has hair tied back and no glasses"
+  },
+  {
+    "dorsal": "119",
+    "foto": "fotos/119.jpg",
+    "total_fotos": 3,
+    "nota": "Woman in black sheer polka-dot long-sleeve mesh top over black bra, black leggings, cheek glitter, purple 'TU ALIADO' sleeve sticker, white TEDRACE wristband on left wrist (dupla with matching partner)"
+  },
+  {
+    "dorsal": "120",
+    "foto": "fotos/120.jpg",
+    "total_fotos": 5,
+    "nota": "Woman with dark hair tied back, small earrings, dark charcoal sports bra and matching high-waisted shorts, rose-gold smartwatch on left wrist, wristband on right wrist"
+  },
+  {
+    "dorsal": "121",
+    "foto": "fotos/121.jpg",
+    "total_fotos": 12,
+    "nota": "Woman with dark bubble ponytail, yellow/gold mirrored sunglasses with cream temples, black Adidas tank top, black Adidas 3-stripe shorts, black Gymshark fingerless gloves, black round watch on left wrist"
+  },
+  {
+    "dorsal": "122",
+    "foto": "fotos/122.jpg",
+    "total_fotos": 6,
+    "nota": "Woman in black visor, black crop tank top, black bottoms, white smartwatch on left wrist, globe tattoo and white/blue wristbands on right wrist"
+  },
+  {
+    "dorsal": "123",
+    "foto": "fotos/123.jpg",
+    "total_fotos": 5,
+    "nota": "Mujer con trenza oscura y brillo en el pelo, lentes oscuros, conjunto deportivo vinotinto con ribete blanco y reloj claro"
+  },
+  {
+    "dorsal": "124",
+    "foto": "fotos/124.jpg",
+    "total_fotos": 15,
+    "nota": "Two women (dupla) in matching yellow Adidas 3-stripe shirts and teal shorts; center with two black braids, blue mirrored sunglasses, black/blue gloves; left with yellow hair ribbon."
+  },
+  {
+    "dorsal": "125",
+    "foto": "fotos/125.jpg",
+    "total_fotos": 6,
+    "nota": "Two women (dupla) in matching lavender sports bras with white wave logo and purple/neon-yellow shorts; left with spiral arm tattoo; right with white watch and bracelets."
+  },
+  {
+    "dorsal": "126",
+    "foto": "fotos/126.jpg",
+    "total_fotos": 2,
+    "nota": "Female, dark braid/ponytail with green/yellow ribbons and star clips, teal/yellow top, teal shorts, black wrist wrap"
+  },
+  {
+    "dorsal": "127",
+    "foto": "fotos/127.jpg",
+    "total_fotos": 4,
+    "nota": "Two women (dupla) in matching black sports bras and white shorts; left with braided hair looking at watch; right taller with black sunglasses and black watch."
+  },
+  {
+    "dorsal": "128",
+    "foto": "fotos/128.jpg",
+    "total_fotos": 3,
+    "nota": "Two women (dupla) in matching black sheer mesh tops over black sports bras/leggings; left with red mirrored sunglasses, orange watchband, yellow/blue wristband; right blonde with white hair ribbon."
+  },
+  {
+    "dorsal": "129",
+    "foto": "fotos/129.jpg",
+    "total_fotos": 4,
+    "nota": "Woman with slicked-back glitter hair, black tank/unitard with white trim, gold rectangular pendant, red nails, blue/yellow wristbands, black watch"
+  },
+  {
+    "dorsal": "130",
+    "foto": "fotos/130.jpg",
+    "total_fotos": 2,
+    "nota": "Woman with braided hair, hot pink Adidas sleeveless top, black Techfit shorts, yellow and blue wristbands"
+  },
+  {
+    "dorsal": "131",
+    "foto": "fotos/131.jpg",
+    "total_fotos": 3,
+    "nota": "Mujer, gorra negra LA, lentes deportivos tornasol, collar plateado con cruz, top negro de tirantes, cangurera negra con cierre, uñas blancas, pulseras blanca/amarilla en derecha, pulsera roja y Apple Watch en izquierda."
+  },
+  {
+    "dorsal": "132",
+    "foto": "fotos/132.jpg",
+    "total_fotos": 6,
+    "nota": "Duo of women in matching black sheer-sleeve blue/grey camo tops, black leggings, blue hair clips and hair glitter; right athlete wears dark sport sunglasses."
+  },
+  {
+    "dorsal": "133",
+    "foto": "fotos/133.jpg",
+    "total_fotos": 12,
+    "nota": "Woman in white crop top over yellow bra, pink Adidas shorts, dark ponytail with two white star hair clips"
+  },
+  {
+    "dorsal": "134",
+    "foto": "fotos/134.jpg",
+    "total_fotos": 3,
+    "nota": "Woman with ponytail, white-framed pink sunglasses, dental braces, black Under Armour sports bra, watch on left wrist, white/yellow/blue wristbands on right wrist"
+  },
+  {
+    "dorsal": "135",
+    "foto": "fotos/135.jpg",
+    "total_fotos": 12,
+    "nota": "Mujer, cabello ondulado rojo/borgoña, brillo rosado en mejilla izquierda, top corto amarillo claro, short fucsia y pulsera amarilla/azul"
+  },
+  {
+    "dorsal": "137",
+    "foto": "fotos/137.jpg",
+    "total_fotos": 11,
+    "nota": "Woman with blonde-highlighted ponytail, black visor, black sleeveless top, royal blue shorts, black socks, white sneakers, yellow left wristband."
+  },
+  {
+    "dorsal": "138",
+    "foto": "fotos/138.jpg",
+    "total_fotos": 6,
+    "nota": "Woman in cream halter sports bra, olive bottoms, cream-framed orange mirrored sunglasses, dark ponytail, yellow and blue wristbands on right wrist"
+  },
+  {
+    "dorsal": "139",
+    "foto": "fotos/139.jpg",
+    "total_fotos": 5,
+    "nota": "Female, dark ponytail with pink star clips, light pink DFYNE short-sleeve top and matching shorts, blue/white wristbands"
+  },
+  {
+    "dorsal": "140",
+    "foto": "fotos/140.jpg",
+    "total_fotos": 7,
+    "nota": "Mujer con moño oscuro y lazo rojo, conjunto blanco de top y short con estrellas negras, pulseras en muñeca derecha y reloj negro"
+  },
+  {
+    "dorsal": "141",
+    "foto": "fotos/141.jpg",
+    "total_fotos": 22,
+    "nota": "Mujer, coleta castaña con lazo celeste, parche redondo en la frente, top deportivo blanco, short azul petróleo, collares plateados finos, reloj negro y pulseras en derecha, pulseras negra/blanca/amarilla en izquierda."
+  },
+  {
+    "dorsal": "142",
+    "foto": "fotos/142.jpg",
+    "total_fotos": 13,
+    "nota": "Woman with dark hair tied back, purple/green mirrored visor sunglasses, taupe V-neck sports bra, lilac shorts with 'B.' logo, blue/yellow/pink wristbands on right wrist, watch and QR wristband on raised left wrist"
+  },
+  {
+    "dorsal": "143",
+    "foto": "fotos/143.jpg",
+    "total_fotos": 12,
+    "nota": "Woman with flying brown ponytail, white gem dots under right eye and above left brow, white spaghetti-strap tank top, black shorts, yellow/blue wristbands on right wrist"
+  },
+  {
+    "dorsal": "144",
+    "foto": "fotos/144.jpg",
+    "total_fotos": 1,
+    "nota": "woman with ponytail, black stud earring, gold pendant, black tank with white armhole trim, black leggings with white waist piping, white wristband and watch, mint nail polish"
+  },
+  {
+    "dorsal": "145",
+    "foto": "fotos/145.jpg",
+    "total_fotos": 1,
+    "nota": "Woman with white visor, navy blue sports bra and matching navy bottoms with white cursive B logo, watch on left wrist, white/black wristband on right wrist"
+  },
+  {
+    "dorsal": "147",
+    "foto": "fotos/147.jpg",
+    "total_fotos": 1,
+    "nota": "Woman, dark high ponytail, rainbow visor sunglasses, black sports bra, white K biker shorts, gray towel at hip, white socks/sneakers, pink-band watch"
+  },
+  {
+    "dorsal": "148",
+    "foto": "fotos/148.jpg",
+    "total_fotos": 1,
+    "nota": "Woman, dark hair tied back, black sports bra, red shorts, bright pink/red sneakers, white wristband on right wrist, thigh tattoo"
+  },
+  {
+    "dorsal": "149",
+    "foto": "fotos/149.jpg",
+    "total_fotos": 1,
+    "nota": "woman with pink femmeXtra visor, bun, dark sunglasses, black-red EST. 2023 SMART TRAINING sleeveless shirt, black bottoms, QR and yellow-blue right wristbands"
+  },
+  {
+    "dorsal": "150",
+    "foto": "fotos/150.jpg",
+    "total_fotos": 3,
+    "nota": "Woman, dark ponytail, white/purple visor sunglasses, white tank over patterned dark bra, gold Star of David necklace, black Adidas shorts, white TEDRACE wristband and smartwatch left wrist"
+  },
+  {
+    "dorsal": "152",
+    "foto": "fotos/152.jpg",
+    "total_fotos": 5,
+    "nota": "Woman, dark ponytail, blue mirrored wraparound sunglasses, pale mint-green Adidas sports bra, navy blue shorts, black watch on right wrist, white/blue/yellow wristbands on left wrist"
+  },
+  {
+    "dorsal": "153",
+    "foto": "fotos/153.jpg",
+    "total_fotos": 1,
+    "nota": "Woman, dark braided hair, gold hoop earrings, gold medallion necklace, black and slate-blue sports bra, black shorts, yellow/blue right wristband, white/black left wristband."
+  },
+  {
+    "dorsal": "154",
+    "foto": "fotos/154.jpg",
+    "total_fotos": 2,
+    "nota": "Woman, braided dark hair, neon-green/black visor sunglasses, neon-green crop top over black sports bra, black shorts, neon-green Nike socks, black shoes, tattoos on left arm, ribs, left thigh, heart-barbell on right upper arm."
+  },
+  {
+    "dorsal": "155",
+    "foto": "fotos/155.jpg",
+    "total_fotos": 3,
+    "nota": "male, short beard, grey-olive visor, neon green/blue mirrored sunglasses, bright blue sleeveless tank with white stripes logo, olive shorts, grey watch on left wrist"
+  },
+  {
+    "dorsal": "156",
+    "foto": "fotos/156.jpg",
+    "total_fotos": 2,
+    "nota": "Woman, dark braided hair with red star clip, gold-rimmed sunglasses, black sleeveless SMART EST. 2023 t-shirt"
+  },
+  {
+    "dorsal": "157",
+    "foto": "fotos/157.jpg",
+    "total_fotos": 5,
+    "nota": "Woman, dark hair in high pigtails with glitter, dark sunglasses, black sleeveless jumpsuit, grey/red sneakers, white smartwatch on left wrist, black/yellow right wrist strap"
+  },
+  {
+    "dorsal": "158",
+    "foto": "fotos/158.jpg",
+    "total_fotos": 7,
+    "nota": "Woman, dark braided hair in ponytail, small gold hoop earrings, black and slate-blue colorblock sports bra/top"
+  },
+  {
+    "dorsal": "159",
+    "foto": "fotos/159.jpg",
+    "total_fotos": 4,
+    "nota": "Woman, dark braids with star clips, dark sunglasses, black/light-blue sports bra and matching shorts, neon green Adidas sneakers, white right wrist strap"
+  },
+  {
+    "dorsal": "160",
+    "foto": "fotos/160.jpg",
+    "total_fotos": 1,
+    "nota": "Mujer, trenzas oscuras, gafas de pantalla azul espejada con marco gris claro, top deportivo blanco/lila, shorts negros, brillantina en pecho, reloj morado y pulsera amarilla TEDRACE muñeca izquierda"
+  },
+  {
+    "dorsal": "161",
+    "foto": "fotos/161.jpg",
+    "total_fotos": 22,
+    "nota": "Woman, brown ponytail, thin-rimmed glasses, white Adidas t-shirt, light lilac leggings, smartwatch and white wristband on left wrist"
+  },
+  {
+    "dorsal": "164",
+    "foto": "fotos/164.jpg",
+    "total_fotos": 9,
+    "nota": "Female, black baseball cap, dark ponytail, dark purple/navy strappy sports bra, small hoop earring, white/black 'TEDRACE Dorsal 164' strap on right wrist"
+  },
+  {
+    "dorsal": "165",
+    "foto": "fotos/165.jpg",
+    "total_fotos": 4,
+    "nota": "Woman, blonde ponytail, navy visor, black sports bra, black Nike Pro shorts with peach waistband, white sneakers, white left wrist strap"
+  },
+  {
+    "dorsal": "166",
+    "foto": "fotos/166.jpg",
+    "total_fotos": 1,
+    "nota": "woman, dark hair tied back, white-framed mirrored visor sunglasses, black tank top, black mesh-panel shorts, smartwatch and red string on left wrist"
+  },
+  {
+    "dorsal": "169",
+    "foto": "fotos/169.jpg",
+    "total_fotos": 2,
+    "nota": "Woman, light brown hair in ponytail, dark sport sunglasses, black Nike sports bra, black biker shorts, white left wristband and watch, black socks and shoes"
+  },
+  {
+    "dorsal": "170",
+    "foto": "fotos/170.jpg",
+    "total_fotos": 1,
+    "nota": "Woman with dark hair in small top braids, silver-framed yellow-tinted wraparound sunglasses, burgundy sports bra with M logo and matching shorts, delicate pendant necklace, yellow/blue right wristbands"
+  },
+  {
+    "dorsal": "171",
+    "foto": "fotos/171.jpg",
+    "total_fotos": 3,
+    "nota": "Woman with reddish-brown braids and star hair clips, forehead rhinestones, clear-frame glasses, black sports bra, black pleated skirt, white watch on left wrist, yellow/blue/black straps on right wrist"
+  },
+  {
+    "dorsal": "172",
+    "foto": "fotos/172.jpg",
+    "total_fotos": 3,
+    "nota": "Woman, dark hair in braids with star clips, black and light-blue colorblock sports bra, matching black and light-blue shorts, left shoulder tattoo, right inner forearm tattoo, black/white wristband on right wrist, red nail polish"
+  },
+  {
+    "dorsal": "173",
+    "foto": "fotos/173.jpg",
+    "total_fotos": 4,
+    "nota": "Woman with braided cornrows/ponytail, blue-white mirrored sports sunglasses, mint green spaghetti-strap sports bra, black alo ribbed shorts."
+  },
+  {
+    "dorsal": "175",
+    "foto": "fotos/175.jpg",
+    "total_fotos": 2,
+    "nota": "Woman, dark hair tied back, black sports bra with small center logo, periwinkle blue-grey shorts with pink towel at left hip, yellow/blue wristband on right wrist, black smartwatch and white wristband on left wrist"
+  },
+  {
+    "dorsal": "177",
+    "foto": "fotos/177.jpg",
+    "total_fotos": 12,
+    "nota": "Woman with dark hair in ponytail, black sports bra and black bottoms, blue/yellow right wristbands, black smartwatch and black/white strap on left wrist"
+  },
+  {
+    "dorsal": "178",
+    "foto": "fotos/178.jpg",
+    "total_fotos": 2,
+    "nota": "Woman with slicked-back hair, dark sunglasses, light ice-blue long-sleeve half-zip On Running top, black shorts."
+  },
+  {
+    "dorsal": "179",
+    "foto": "fotos/179.jpg",
+    "total_fotos": 13,
+    "nota": "Woman with braided dark hair and pink/blue star hair clips, rainbow-mirrored shield sunglasses, navy sports bra with B logo, yellow star earring"
+  },
+  {
+    "dorsal": "180",
+    "foto": "fotos/180.jpg",
+    "total_fotos": 1,
+    "nota": "woman, grey bucket hat, reflective sunglasses, light grey access t-shirt, grey marbled shorts with pink drawstring, white wristband on right wrist"
+  },
+  {
+    "dorsal": "181",
+    "foto": "fotos/181.jpg",
+    "total_fotos": 10,
+    "nota": "woman, dark reddish-brown hair, black/white-trimmed FDE HYROX sports bra, black shorts, black shoes, blue/yellow wristbands on right wrist"
+  },
+  {
+    "dorsal": "182",
+    "foto": "fotos/182.jpg",
+    "total_fotos": 3,
+    "nota": "Woman with braided hair and star clips, pale yellow sleeveless top, yellow band and white wrist strap on right wrist, yellow smartwatch on left wrist"
+  },
+  {
+    "dorsal": "183",
+    "foto": "fotos/183.jpg",
+    "total_fotos": 18,
+    "nota": "Female athlete, long reddish-brown hair with pink clip, black sleeveless 'SMART TRAINING' graphic tank top, black shorts, black crew socks, purple sneakers, black watch on right wrist, white/black and blue wristbands on left wrist."
+  },
+  {
+    "dorsal": "184",
+    "foto": "fotos/184.jpg",
+    "total_fotos": 6,
+    "nota": "Woman with dark hair in two braids with gold ties, dark navy sports bra and leggings (Gymshark logo), bright pink sneakers with white socks, black right wrist strap, blue/yellow left wristbands"
+  },
+  {
+    "dorsal": "185",
+    "foto": "fotos/185.jpg",
+    "total_fotos": 18,
+    "nota": "Female, brown ponytail, dark purple/plum sports bra and matching shorts/leggings, smartwatch/bracelets on left wrist, black/white/blue bands on right wrist."
+  },
+  {
+    "dorsal": "186",
+    "foto": "fotos/186.jpg",
+    "total_fotos": 28,
+    "nota": "Woman, dark hair with star clips, white reflective sports sunglasses, gold nameplate necklace, burgundy high-neck sports bra and shorts, black smartwatch on left wrist, yellow/blue/white wristbands on right wrist"
+  },
+  {
+    "dorsal": "188",
+    "foto": "fotos/188.jpg",
+    "total_fotos": 1,
+    "nota": "male, bald, long salt-and-pepper beard, silver chain, purple sleeveless adidas liper tank top, black Puma shorts, blue/white left wristband"
+  },
+  {
+    "dorsal": "189",
+    "foto": "fotos/189.jpg",
+    "total_fotos": 3,
+    "nota": "Bald man with grey/white beard in purple sleeveless Adidas/Liper tank top, black shorts, and blue/white wristbands running alongside woman in white bandana and purple sports bra"
+  },
+  {
+    "dorsal": "190",
+    "foto": "fotos/190.jpg",
+    "total_fotos": 2,
+    "nota": "Woman with dark hair tied back, braces, black tank top, black shorts (running in dupla with man in white/black sunglasses, black Nike t-shirt, black shorts, white/black wristband on right wrist)"
+  },
+  {
+    "dorsal": "191",
+    "foto": "fotos/191.jpg",
+    "total_fotos": 3,
+    "nota": "Man, short dark hair, goatee, small left hoop earring, black sleeveless Adidas tank top, black shorts, white wristband on right wrist, Apple Watch on left wrist, blue ring."
+  },
+  {
+    "dorsal": "192",
+    "foto": "fotos/192.jpg",
+    "total_fotos": 2,
+    "nota": "Dupla: tall man in grey t-shirt, grey camo shorts, black sunglasses, striped socks, grey shoes; woman in black alo visor, grey sports bra, grey leggings, black/pink shoes"
+  },
+  {
+    "dorsal": "195",
+    "foto": "fotos/195.jpg",
+    "total_fotos": 6,
+    "nota": "Woman with dark high ponytail, white-framed yellow-green mirrored sunglasses, red sports bra, black shorts with green waistband and red piping, black watch and yellow band on left wrist, small palm tree tattoo on right shoulder"
+  },
+  {
+    "dorsal": "196",
+    "foto": "fotos/196.jpg",
+    "total_fotos": 11,
+    "nota": "Dupla: bearded man in black Spiritual Gangster t-shirt, red shield sunglasses, chain necklace, black pants, tattooed right arm; woman in black halter bra, black bottoms with fanny pack, reflective shield sunglasses"
+  },
+  {
+    "dorsal": "197",
+    "foto": "fotos/197.jpg",
+    "total_fotos": 4,
+    "nota": "Dupla: bald bearded man in black tank with chest logo, green right arm sleeve, black shorts, red socks; woman with braided hair and red ribbon, black sports bra, black shorts, black left forearm sleeve, thigh tattoo, red socks"
+  },
+  {
+    "dorsal": "199",
+    "foto": "fotos/199.jpg",
+    "total_fotos": 4,
+    "nota": "Woman in black sports bra and black leggings (posing with shirtless bearded tattooed man in black shorts)"
+  },
+  {
+    "dorsal": "200",
+    "foto": "fotos/200.jpg",
+    "total_fotos": 5,
+    "nota": "Woman with dark hair in bun, orange/red mirrored sunglasses, white sports bra, pink/coral shorts, watch and blue wristband on right wrist, Chinese character tattoo on left arm"
+  },
+  {
+    "dorsal": "201",
+    "foto": "fotos/201.jpg",
+    "total_fotos": 6,
+    "nota": "Dupla: shirtless male with black TED headband and blue-mirrored sunglasses + female with black TED headband, green-mirrored sunglasses, navy crop top, butterfly chest tattoo"
+  },
+  {
+    "dorsal": "202",
+    "foto": "fotos/202.jpg",
+    "total_fotos": 8,
+    "nota": "Woman with dark high ponytail, dark amber visor sunglasses, black \"APEX\" mountain-logo sports bra, black shorts, blue and yellow/black wristbands on right wrist, dark watch on left wrist"
+  },
+  {
+    "dorsal": "203",
+    "foto": "fotos/203.jpg",
+    "total_fotos": 5,
+    "nota": "Dupla: female with braided hair, pink-mirrored visor sunglasses, white tank top, olive shorts + male with navy cap, dark sunglasses, grey t-shirt, olive shorts, left forearm floral tattoo"
+  },
+  {
+    "dorsal": "204",
+    "foto": "fotos/204.jpg",
+    "total_fotos": 5,
+    "nota": "Woman with slicked-back dark hair, pink-framed reflective visor sunglasses, black unitard with white contrast seams and 'RS' chest logo, yellow/blue right wristbands."
+  },
+  {
+    "dorsal": "205",
+    "foto": "fotos/205.jpg",
+    "total_fotos": 4,
+    "nota": "Woman with braided dark hair, black sleeveless Athleta HYROX top, black/white celestial-patterned shorts, yellow and light blue wristbands on left wrist"
+  },
+  {
+    "dorsal": "206",
+    "foto": "fotos/206.jpg",
+    "total_fotos": 7,
+    "nota": "Woman with dark hair in ponytail, pearl stud earrings, royal blue sports bra with white trim, matching blue bottoms."
+  },
+  {
+    "dorsal": "207",
+    "foto": "fotos/207.jpg",
+    "total_fotos": 1,
+    "nota": "Woman, dark center-parted hair, rainbow shield sunglasses, dark green sleeveless 'AJA' crop top, black Puma fingerless gloves, black shorts, yellow/blue wristband right wrist, white-band watch left wrist"
+  },
+  {
+    "dorsal": "210",
+    "foto": "fotos/210.jpg",
+    "total_fotos": 4,
+    "nota": "Man with dark hair, beard, gold mirrored sunglasses, black Adidas tank top, black shorts, grey/red sneakers, black socks, white wristband on left wrist (running beside woman in black mesh top and blue shorts)"
+  },
+  {
+    "dorsal": "212",
+    "foto": "fotos/212.jpg",
+    "total_fotos": 1,
+    "nota": "Dupla: shirtless man with dark hair and red-framed sunglasses; woman with glasses, black Nike Pro headband, long ponytail, burgundy RØA long-sleeve top"
+  },
+  {
+    "dorsal": "213",
+    "foto": "fotos/213.jpg",
+    "total_fotos": 4,
+    "nota": "dupla: man in sage grey tee, maroon shorts, black right wristband; woman in black-white patterned romper over sheer mesh long-sleeve top"
+  },
+  {
+    "dorsal": "214",
+    "foto": "fotos/214.jpg",
+    "total_fotos": 4,
+    "nota": "Hombre sin franela, pelo rizado corto oscuro, tira nasal negra, cadena dorada, shorts negros RS, tatuaje en brazo derecho, reloj muñeca izquierda, bandas negra/azul/amarilla muñeca derecha"
+  },
+  {
+    "dorsal": "215",
+    "foto": "fotos/215.jpg",
+    "total_fotos": 4,
+    "nota": "woman, dark hair tied back, black-yellow mesh sports bra, black-yellow striped leggings, watch on left wrist, raised right arm"
+  },
+  {
+    "dorsal": "216",
+    "foto": "fotos/216.jpg",
+    "total_fotos": 2,
+    "nota": "woman with slicked-back hair, tortoiseshell sunglasses, white sports bra with black straps, black bottoms, white smartwatch, small shoulder heart and forearm tattoos"
+  },
+  {
+    "dorsal": "217",
+    "foto": "fotos/217.jpg",
+    "total_fotos": 6,
+    "nota": "Female, middle-parted braided dark hair, black sports bra, black shorts, red nail polish, black smartwatch on left wrist (on rower)"
+  },
+  {
+    "dorsal": "218",
+    "foto": "fotos/218.jpg",
+    "total_fotos": 2,
+    "nota": "Older male, black-and-white cap backwards, orange-mirrored sunglasses, white sleeveless tank top, black shorts, yellow/blue right wristbands, black watch left wrist"
+  },
+  {
+    "dorsal": "219",
+    "foto": "fotos/219.jpg",
+    "total_fotos": 1,
+    "nota": "man, slicked-back black hair, white-frame sunglasses, distressed white SATISFY RUNNING t-shirt, dark camo shorts, black left smartwatch"
+  },
+  {
+    "dorsal": "223",
+    "foto": "fotos/223.jpg",
+    "total_fotos": 22,
+    "nota": "Man in backwards white cap, dark sunglasses with black nose strip, navy sleeveless Nike tank"
+  },
+  {
+    "dorsal": "225",
+    "foto": "fotos/225.jpg",
+    "total_fotos": 3,
+    "nota": "male (foreground right), black sunglasses, black HYROX Puma t-shirt, black HYROX shorts, black socks/shoes, white and blue wristbands (paired with male in red-mirrored sunglasses, same black HYROX kit)"
+  },
+  {
+    "dorsal": "231",
+    "foto": "fotos/231.jpg",
+    "total_fotos": 17,
+    "nota": "male (legs/arms only), grey fingerless gloves, orange-strap watch left wrist, white Dorsal wristband right wrist, blue socks, grey sneakers"
+  },
+  {
+    "dorsal": "232",
+    "foto": "fotos/232.jpg",
+    "total_fotos": 5,
+    "nota": "Man in backwards black HYROX cap and black Hyrox Valencia Puma sleeveless tank"
+  },
+  {
+    "dorsal": "233",
+    "foto": "fotos/233.jpg",
+    "total_fotos": 9,
+    "nota": "Dupla of two shirtless muscular men: one in reflective blue sunglasses and grey shorts with wolf chest tattoo and yellow wristband; one in dark sunglasses and black/red patterned shorts with chest/arm tattoos and black watch"
+  },
+  {
+    "dorsal": "235",
+    "foto": "fotos/235.jpg",
+    "total_fotos": 1,
+    "nota": "Shirtless man with dark hair, thin mustache, gold pendant necklace, yellow TEDRACE wristband, orange watch, and forearm script tattoos holding a black medicine ball"
+  },
+  {
+    "dorsal": "236",
+    "foto": "fotos/236.jpg",
+    "total_fotos": 5,
+    "nota": "Shirtless man with short dark hair, black shorts, white shoes, white-yellow-black right wristband"
+  },
+  {
+    "dorsal": "239",
+    "foto": "fotos/239.jpg",
+    "total_fotos": 9,
+    "nota": "Man, black Adidas cap, beard/mustache, pale blue-white t-shirt with monkey chest logo, gray shorts, black QR wristband with blue/yellow band on right wrist, dark watch on left wrist."
+  },
+  {
+    "dorsal": "240",
+    "foto": "fotos/240.jpg",
+    "total_fotos": 6,
+    "nota": "Male, short dark hair with grey temples, goatee, black Nike sleeveless tank, black Nike shorts, white wristband over yellow band on left wrist"
+  },
+  {
+    "dorsal": "241",
+    "foto": "fotos/241.jpg",
+    "total_fotos": 6,
+    "nota": "Older male, short grey hair, dark sunglasses with neon yellow temples, black FDE/HYROX sleeveless jersey, white TED wristband on right wrist, yellow/blue band on left wrist"
+  },
+  {
+    "dorsal": "242",
+    "foto": "fotos/242.jpg",
+    "total_fotos": 10,
+    "nota": "bald man, short beard, red sports sunglasses, white rosary necklace, black Nike tank, black shorts, butterfly tattoo left arm, smartwatch & white wristband left wrist"
+  },
+  {
+    "dorsal": "243",
+    "foto": "fotos/243.jpg",
+    "total_fotos": 1,
+    "nota": "Man with short dark salt-and-pepper hair in dark grey Adidas sleeveless tank, black watch on right wrist"
+  },
+  {
+    "dorsal": "246",
+    "foto": "fotos/246.jpg",
+    "total_fotos": 9,
+    "nota": "Male, short dark buzzed hair, black HYROX tank top with yellow side accents, black shorts, yellow chalk on chest/neck, black/blue/white wristbands on right wrist"
+  },
+  {
+    "dorsal": "247",
+    "foto": "fotos/247.jpg",
+    "total_fotos": 3,
+    "nota": "Male, bald, muscular, dark charcoal perforated sleeveless tank with small white chevron chest logo, camo shorts, dark gloves, white wristband on right wrist"
+  },
+  {
+    "dorsal": "248",
+    "foto": "fotos/248.jpg",
+    "total_fotos": 6,
+    "nota": "Bald man, grey/red/black geometric sleeveless Smart Training tank, olive shorts, left forearm tattoos, white/blue/yellow wristbands on right wrist, dark watch on left wrist"
+  },
+  {
+    "dorsal": "249",
+    "foto": "fotos/249.jpg",
+    "total_fotos": 7,
+    "nota": "Man with short dark hair in black Nike t-shirt, full right forearm tattoo, blue and white wristbands"
+  },
+  {
+    "dorsal": "250",
+    "foto": "fotos/250.jpg",
+    "total_fotos": 6,
+    "nota": "Male, coral/red cap with black stripe, grey/neon yellow HYROX tank, patterned grey shorts, tattooed arms, black smartwatch on right wrist"
+  },
+  {
+    "dorsal": "251",
+    "foto": "fotos/251.jpg",
+    "total_fotos": 5,
+    "nota": "Man, short dark hair, grey/red/black geometric short-sleeve Smart Training shirt, black Nike shorts, left forearm tattoo, white/blue/yellow wristbands on right wrist"
+  },
+  {
+    "dorsal": "253",
+    "foto": "fotos/253.jpg",
+    "total_fotos": 1,
+    "nota": "Hombre, visera negra Adidas, lentes oscuros espejados, barba, franelilla negra Adidas, short negro, guantes negros, medias negras Adidas y zapatos blancos/rosados"
+  },
+  {
+    "dorsal": "254",
+    "foto": "fotos/254.jpg",
+    "total_fotos": 6,
+    "nota": "Man, short dark fade hair, thin gold chain, gold ring on left hand, light-blue/yellow sports watch, black textured tank top, black shorts"
+  },
+  {
+    "dorsal": "255",
+    "foto": "fotos/255.jpg",
+    "total_fotos": 5,
+    "nota": "Male, grey Compressport visor, green mirrored sunglasses, short beard, bright cyan sleeveless tank, olive/black shorts, left forearm script tattoo, blue watch on left wrist, white/yellow bands on right wrist"
+  },
+  {
+    "dorsal": "256",
+    "foto": "fotos/256.jpg",
+    "total_fotos": 5,
+    "nota": "male, slicked-back brown hair, orange-tinted sunglasses with black nose strip, black tank with yellow splatter and white graphic, white wristband on right wrist"
+  },
+  {
+    "dorsal": "257",
+    "foto": "fotos/257.jpg",
+    "total_fotos": 3,
+    "nota": "Male, black NY Yankees cap, black-white mirrored shield sunglasses, black sleeveless tank top, black RUN shorts, waist belt"
+  },
+  {
+    "dorsal": "258",
+    "foto": "fotos/258.jpg",
+    "total_fotos": 7,
+    "nota": "male, backwards black cap, dark sunglasses with tan temples, dark full beard, black/grey striped t-shirt, tree tattoo on left upper arm, smartwatch on right wrist"
+  },
+  {
+    "dorsal": "259",
+    "foto": "fotos/259.jpg",
+    "total_fotos": 3,
+    "nota": "male, short curly black hair, black sleeveless hooded tank with gold LEHAIM logo, black watch on left wrist, white wristband on right wrist"
+  },
+  {
+    "dorsal": "260",
+    "foto": "fotos/260.jpg",
+    "total_fotos": 10,
+    "nota": "Shirtless male, spiky brown hair, short beard, yellow-green mirrored visor sunglasses, black nose strip, gold chain, chest/shoulder tattoos, black compression arm sleeves (Regent), black watch and blue-white wristband on left wrist"
+  },
+  {
+    "dorsal": "261",
+    "foto": "fotos/261.jpg",
+    "total_fotos": 4,
+    "nota": "Male, short dark buzzcut hair, clean-shaven, grey short-sleeve t-shirt, eagle tattoo on right upper arm, script tattoo on forearm, yellow and white TEDRACE wristbands on right wrist"
+  },
+  {
+    "dorsal": "262",
+    "foto": "fotos/262.jpg",
+    "total_fotos": 4,
+    "nota": "male, short black hair, goatee, black sunglasses, black/grey camo tank with white trim and FDE HYROX logo, white wristband on right wrist"
+  },
+  {
+    "dorsal": "263",
+    "foto": "fotos/263.jpg",
+    "total_fotos": 10,
+    "nota": "male, trimmed brown beard, black visor, mirrored shield sunglasses, black tank top, black fingerless lifting grips/gloves, blue-yellow wristband on right wrist, black watch on left wrist"
+  },
+  {
+    "dorsal": "264",
+    "foto": "fotos/264.jpg",
+    "total_fotos": 4,
+    "nota": "Male, receding light brown hair, beard, black Shimano sport sunglasses, black Hyrox/Indominus t-shirt, dark shorts, white TEDRACE wristband on left wrist"
+  },
+  {
+    "dorsal": "266",
+    "foto": "fotos/266.jpg",
+    "total_fotos": 4,
+    "nota": "Male, short dark hair, full dark beard, white sleeveless Adidas tank top with grey/navy shoulder stripes"
+  },
+  {
+    "dorsal": "267",
+    "foto": "fotos/267.jpg",
+    "total_fotos": 5,
+    "nota": "Male, shirtless, short curly dark hair, black shorts, black TED wrist wrap and blue/white wristband on left wrist"
+  },
+  {
+    "dorsal": "268",
+    "foto": "fotos/268.jpg",
+    "total_fotos": 3,
+    "nota": "Male, shirtless, short dark hair, stubble, red-framed mirrored sunglasses, gold chain, chest script tattoos and full left arm portrait/sleeve tattoo, black shorts, white TED wristband on left wrist"
+  },
+  {
+    "dorsal": "269",
+    "foto": "fotos/269.jpg",
+    "total_fotos": 3,
+    "nota": "male, backwards black Adidas cap, mirrored sport sunglasses, black sleeveless Adidas top, black shorts, dark sports watch on left wrist"
+  },
+  {
+    "dorsal": "271",
+    "foto": "fotos/271.jpg",
+    "total_fotos": 7,
+    "nota": "Male, short dark hair, stubble, black nasal strip, black Nike tank top, tribal shoulder and forearm band tattoos, white wristband"
+  },
+  {
+    "dorsal": "272",
+    "foto": "fotos/272.jpg",
+    "total_fotos": 11,
+    "nota": "Hombre sin camiseta, cabello corto oscuro, barba, gafas deportivas negro/rojo, short negro Nike Running Division, pulseras blanca/negra/amarilla en muñeca derecha"
+  },
+  {
+    "dorsal": "273",
+    "foto": "fotos/273.jpg",
+    "total_fotos": 4,
+    "nota": "Male, short dark buzzed hair, stubble, shirtless, chest tattoo, black fingerless EXE gloves, yellow ATLETA wristband"
+  },
+  {
+    "dorsal": "275",
+    "foto": "fotos/275.jpg",
+    "total_fotos": 4,
+    "nota": "Hombre, cabello corto oscuro degradado, barba corta, franela sin mangas azul marino Puma, banda negra en muñeca derecha y negra/amarilla en izquierda"
+  },
+  {
+    "dorsal": "276",
+    "foto": "fotos/276.jpg",
+    "total_fotos": 3,
+    "nota": "Male, shaved/bald head, purple HYROX Puma t-shirt, white shorts with black trim, black wrist wrap, silver watch"
+  },
+  {
+    "dorsal": "277",
+    "foto": "fotos/277.jpg",
+    "total_fotos": 3,
+    "nota": "Man with short dark wavy hair, bright cyan long-sleeve shirt, blue wristband on left wrist"
+  },
+  {
+    "dorsal": "278",
+    "foto": "fotos/278.jpg",
+    "total_fotos": 1,
+    "nota": "Hombre, cabello corto oscuro, gafas deportivas negro/rojo, franela sin mangas beige ROOM, short negro Adidas, tatuaje manga completa en brazo izquierdo"
+  },
+  {
+    "dorsal": "281",
+    "foto": "fotos/281.jpg",
+    "total_fotos": 6,
+    "nota": "Male, backward black cap, full dark beard, black UBX tank top, maroon shorts, yellow-band smartwatch on left wrist, ring on left ring finger"
+  },
+  {
+    "dorsal": "282",
+    "foto": "fotos/282.jpg",
+    "total_fotos": 3,
+    "nota": "man, full beard, silver-frame sunglasses, light grey t-shirt, black wrist wrap and blue wristband, holding black wall ball"
+  },
+  {
+    "dorsal": "284",
+    "foto": "fotos/284.jpg",
+    "total_fotos": 4,
+    "nota": "Male, maroon/black Jeep trucker cap, dark stubble/beard, black Sinch tank top, white wristband on right wrist"
+  },
+  {
+    "dorsal": "285",
+    "foto": "fotos/285.jpg",
+    "total_fotos": 4,
+    "nota": "Male, medium-length wet dark hair, short beard, black t-shirt, dark shorts, white TED wristband"
+  },
+  {
+    "dorsal": "286",
+    "foto": "fotos/286.jpg",
+    "total_fotos": 10,
+    "nota": "Man with messy dark wavy hair, light beard, light blue 'KML.' short-sleeve t-shirt, black/yellow/blue wristbands on right wrist, tattoo on left forearm"
+  },
+  {
+    "dorsal": "288",
+    "foto": "fotos/288.jpg",
+    "total_fotos": 4,
+    "nota": "Male, short dark hair, beard, orange sunglasses on head, stud earring, pink sleeveless Adidas top, white Garmin watch, black wrist wrap"
+  },
+  {
+    "dorsal": "291",
+    "foto": "fotos/291.jpg",
+    "total_fotos": 6,
+    "nota": "Male, shirtless, buzzed dark hair, full beard, red-mirrored sports sunglasses, black shorts, left chest/shoulder tattoo, white wristband on right wrist"
+  },
+  {
+    "dorsal": "292",
+    "foto": "fotos/292.jpg",
+    "total_fotos": 4,
+    "nota": "Male, brown hair & trimmed beard, white earbud in right ear, black long-sleeve compression shirt (S> logo), black cord necklace, red bracelets, white wristband"
+  },
+  {
+    "dorsal": "293",
+    "foto": "fotos/293.jpg",
+    "total_fotos": 2,
+    "nota": "man, clean-shaven, short black hair, black sleeveless shirt, black Nike shorts, left smartwatch, holding black wall ball"
+  },
+  {
+    "dorsal": "294",
+    "foto": "fotos/294.jpg",
+    "total_fotos": 3,
+    "nota": "male, short dark hair, light grey/lavender short-sleeve shirt, black beaded bracelets, white right wristband"
+  },
+  {
+    "dorsal": "297",
+    "foto": "fotos/297.jpg",
+    "total_fotos": 3,
+    "nota": "Male, short black spiky hair, white sleeveless tank top, thin necklace with medallion, yellow ATLETA and white TED wristbands on left wrist"
+  },
+  {
+    "dorsal": "298",
+    "foto": "fotos/298.jpg",
+    "total_fotos": 4,
+    "nota": "Male, short black hair, red-mirrored sunglasses with strap, shirtless, grey-black camo shorts, olive smartwatch and yellow/blue bands right wrist, white/black straps left wrist"
+  },
+  {
+    "dorsal": "299",
+    "foto": "fotos/299.jpg",
+    "total_fotos": 8,
+    "nota": "Male, black paisley bandana, short dark beard, black Adidas sleeveless tank top, black shorts, yellow/blue/white right wristbands, black watch left wrist"
+  },
+  {
+    "dorsal": "300",
+    "foto": "fotos/300.jpg",
+    "total_fotos": 6,
+    "nota": "male, short dark hair, pink-framed mirrored sunglasses, left ear stud, shirtless, Olympic rings rib tattoo, yellow/blue right wristbands"
+  },
+  {
+    "dorsal": "303",
+    "foto": "fotos/303.jpg",
+    "total_fotos": 3,
+    "nota": "Male, messy black hair, gold chain with pendant, shirtless, grey shorts with black drawstring, blue/yellow bands right wrist, black-and-white strap left wrist"
+  },
+  {
+    "dorsal": "305",
+    "foto": "fotos/305.jpg",
+    "total_fotos": 3,
+    "nota": "Shirtless man with buzz cut, goatee, black Nike shorts, black watch on left wrist"
+  },
+  {
+    "dorsal": "306",
+    "foto": "fotos/306.jpg",
+    "total_fotos": 1,
+    "nota": "male, short dark hair, clean-shaven, light cyan sleeveless tank top, white/black TED strap on left wrist"
+  },
+  {
+    "dorsal": "307",
+    "foto": "fotos/307.jpg",
+    "total_fotos": 8,
+    "nota": "Shirtless man, short dark hair and beard, thin silver necklace, black shorts, white/black/yellow wristbands on right wrist, black watch on left wrist"
+  }
+]
